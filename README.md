@@ -4,7 +4,7 @@ A custom PHP web client for browsing Rick and Morty characters, locations, and e
 
 ## Overview
 
-A custom PHP web client for browsing Rick and Morty characters, locations, and episodes using the public Rick and Morty API.
+This is the earlier PHP implementation of the Rick and Morty explorer idea. It is useful beside the newer [Rick and Morty Next.js](https://github.com/algisbernatovics/rick-and-morty-nextjs) version because it shows growth from custom PHP MVC structure to a typed modern frontend.
 
 ## Preview
 
@@ -29,17 +29,7 @@ Screenshots are included as `prev0.png` through `prev5.png`.
 - Tailwind CSS
 - Rick and Morty API
 
-## Project Structure
-
-- `public_html/index.php` - front controller
-- `app/Models/` - API-backed domain models
-- `app/Controllers/` - request controllers
-- `app/Views/` - Twig templates
-- `prev0.png ... prev5.png` - portfolio screenshots
-
-## Getting Started
-
-Install dependencies and configure environment:
+## Run
 
 ```bash
 composer install
@@ -50,11 +40,14 @@ npm run dev
 
 Serve `public_html/index.php` with a local PHP server or web server.
 
-## Portfolio Notes
+## Project Structure
 
-- Strong PHP portfolio project showing custom routing, templating, API consumption, and caching.
-- Useful comparison point with the newer Next.js version of the same idea.
+- `public_html/index.php` - front controller
+- `app/Models/` - API-backed domain models
+- `app/Controllers/` - request controllers
+- `app/Views/` - Twig templates
+- `prev0.png ... prev5.png` - screenshots
 
-## Status
+## License
 
-Portfolio-ready PHP API client.
+MIT License. See [LICENSE](./LICENSE).
