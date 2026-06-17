@@ -1,28 +1,60 @@
-# Rick and Morty API Viewer
+# Rick and Morty API Client
 
-This program works with api.
-https://rickandmortyapi.com/api/
+A custom PHP web client for browsing Rick and Morty characters, locations, and episodes using the public Rick and Morty API.
 
-With this application, you can easily access information about characters,
-locations, and episodes featured in "Rick and Morty," 
-an American adult animated science-fiction sitcom created by Justin Roiland and Dan Harmon
-for Cartoon Network's nighttime programming block Adult Swim.
+## Overview
 
-## Getting started
+A custom PHP web client for browsing Rick and Morty characters, locations, and episodes using the public Rick and Morty API.
 
-- Run `git clone https://github.com/algisbernatovics/rick-and-morty.git` to clone the project.
-- Navigate to the project root directory.
-- Run `composer install` to get necessary PHP packages.
-- Run `npm install` to get necessary Node.js packages.
-- Run `npm run dev` (optional) to rebuild tailwind.css.
-- Run `cp .env_Example .env` to copy `.env_Example` located in the project root to the same directory as `.env`.
-- Run `php -S localhost:7777` from the public_html folder to start the server.
-- Click on the site link that appears in the terminal to open it in the browser.
-- Try and be happy!
+## Preview
 
-<img src="prev0.png">
-<img src="prev1.png">
-<img src="prev2.png">
-<img src="prev3.png">
-<img src="prev4.png">
-<img src="prev5.png">
+Screenshots are included as `prev0.png` through `prev5.png`.
+
+## Features
+
+- Fetches characters, episodes, and locations from the Rick and Morty API.
+- Uses FastRoute for routing and Twig for templates.
+- Includes caching support through Symfony Cache.
+- Uses Tailwind CSS assets for styling.
+- Includes multiple preview screenshots.
+
+## Tech Stack
+
+- PHP
+- Composer
+- Guzzle
+- FastRoute
+- Twig
+- Symfony Cache
+- Tailwind CSS
+- Rick and Morty API
+
+## Project Structure
+
+- `public_html/index.php` - front controller
+- `app/Models/` - API-backed domain models
+- `app/Controllers/` - request controllers
+- `app/Views/` - Twig templates
+- `prev0.png ... prev5.png` - portfolio screenshots
+
+## Getting Started
+
+Install dependencies and configure environment:
+
+```bash
+composer install
+npm install
+cp .env_Example .env
+npm run dev
+```
+
+Serve `public_html/index.php` with a local PHP server or web server.
+
+## Portfolio Notes
+
+- Strong PHP portfolio project showing custom routing, templating, API consumption, and caching.
+- Useful comparison point with the newer Next.js version of the same idea.
+
+## Status
+
+Portfolio-ready PHP API client.
