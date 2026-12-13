@@ -10,7 +10,22 @@ This repository is kept as a record of the PHP MVC implementation: FastRoute rou
 
 ## Preview
 
-Screenshots are included as `prev0.png` through `prev5.png`.
+<table>
+  <tr>
+    <td width="50%"><img src="prev0.png" alt="Character index with name, species, type and status filters" width="100%"></td>
+    <td width="50%"><img src="prev3.png" alt="Character detail with origin, location and featured episodes" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="prev1.png" alt="Episode list with air dates and character counts" width="100%"></td>
+    <td width="50%"><img src="prev4.png" alt="Episode detail with the characters featured in it" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="prev2.png" alt="Location list with type, dimension and resident counts" width="100%"></td>
+    <td width="50%"><img src="prev5.png" alt="Location detail with its known residents" width="100%"></td>
+  </tr>
+</table>
+
+Character and episode indexes on the left, the matching detail pages on the right.
 
 ## Features
 
