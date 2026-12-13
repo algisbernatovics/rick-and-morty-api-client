@@ -4,7 +4,9 @@ A custom PHP web client for browsing Rick and Morty characters, locations, and e
 
 ## Overview
 
-This is the earlier PHP implementation of the Rick and Morty explorer idea. It is useful beside the newer [Rick and Morty Next.js](https://github.com/algisbernatovics/rick-and-morty-nextjs) version because it shows growth from custom PHP MVC structure to a typed modern frontend.
+**Archived v1 of this idea (PHP MVC, 2023–2024).** The current version is [rick-and-morty-nextjs](https://github.com/algisbernatovics/rick-and-morty-nextjs) — same product idea rebuilt with Next.js, TypeScript and static export.
+
+This repository is kept as a record of the PHP MVC implementation: FastRoute routing, Twig templates, Symfony Cache and a hand-written API client. Comparing the two shows the move from a custom PHP structure to a typed, component-based frontend.
 
 ## Preview
 
